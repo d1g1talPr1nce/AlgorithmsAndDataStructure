@@ -3,67 +3,158 @@
 ```
  ┌───────────────────────────────────────────────┐
  │                                               │
- │      ⟁   A L G O R I T M Y   &               │
- │          D A T O V É   S T R U K T U R Y      │
+ │      ⟁   A L G O R I T H M S   &             │
+ │          D A T A   S T R U C T U R E S        │
  │                                               │
  └───────────────────────────────────────────────┘
 ```
 
-*„I see beyond the veil"*
-
 <br>
 
-![Jazyk](https://img.shields.io/badge/jazyk-C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Language](https://img.shields.io/badge/language-C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![Standard](https://img.shields.io/badge/standard-C11-0d1117?style=for-the-badge)
-![Stav](https://img.shields.io/badge/stav-ve%20výstavbě-6e40c9?style=for-the-badge)
-![Závislosti](https://img.shields.io/badge/závislosti-žádné-2ea043?style=for-the-badge)
+![Status](https://img.shields.io/badge/status-in%20progress-6e40c9?style=for-the-badge)
+![Dependencies](https://img.shields.io/badge/dependencies-none-2ea043?style=for-the-badge)
 
 </div>
 
 ---
 
-## ◈ O projektu
+## ◈ About
 
-Tento repozitář je sbírkou fundamentálních datových struktur a algoritmů
-implementovaných **od nuly v jazyce C** – bez knihoven třetích stran,
-bez abstrakcí, které by zakrývaly podstatu.
+This repository is a collection of fundamental data structures and algorithms
+implemented **from scratch in C**: no third-party libraries and no abstractions
+that would hide what is really going on.
 
-Vznikl jako soubor úloh k univerzitnímu zápočtu, ale jeho skutečný cíl je hlubší:
-porozumět tomu, **jak data žijí v paměti**, jak se rodí, jak se přesouvají
-a jak zanikají.
+It started as a set of university coursework assignments, but its real purpose
+goes deeper: to understand **how data lives in memory**, how it is created,
+how it moves, and how it disappears.
 
-> Každý `malloc` je slib. Každý `free` je jeho splnění.
+> Every `malloc` is a promise. Every `free` is that promise kept.
 
 ---
 
-## ◈ Mapa struktur
+## ◈ Structure Map
 
-| Symbol | Struktura | Adresář | Princip | Stav |
+| Symbol | Structure | Directory | Principle | Status |
 |:---:|---|---|---|:---:|
-| ⟳ | **Konečný stavový automat** | [`FSA/`](./FSA) | Klasifikace vstupu průchodem přes konečnou množinu stavů | ✦ |
-| ▦ | **Vektor** (dynamické pole) | [`Vektor/`](./Vektor) | Souvislý blok paměti s geometrickým růstem kapacity | ✦ |
-| ⛓ | **Spojový seznam** | `LinkedList/` | Uzly propojené ukazateli, paměť roztroušená v haldě | ✦ |
-| ▲ | **Halda** (heap) | `Heap/` | Úplný binární strom uložený v poli, invariant haldy | ✦ |
-| ⑂ | **Binární strom** | `BinaryTree/` | Rekurzivní hierarchie uzlů, uspořádání klíčů | ✦ |
-| ⌗ | **Hashovací funkce** | `HashFunction/` | Zobrazení nekonečné množiny klíčů do konečného prostoru | ✦ |
+| ⟳ | **Finite State Automaton** | [`FSA/`](./FSA) | Classifies input by moving through a finite set of states | ✦ |
+| ▦ | **Vector** (dynamic array) | [`Vektor/`](./Vektor) | Contiguous block of memory with geometric capacity growth | ✦ |
+| ⛓ | **Linked List** | `LinkedList/` | Nodes connected by pointers, memory scattered across the heap | ◌ |
+| ▲ | **Heap** | `Heap/` | Complete binary tree stored in an array, governed by the heap invariant | ◌ |
+| ⑂ | **Binary Tree** | `BinaryTree/` | Recursive hierarchy of nodes with ordered keys | ◌ |
+| ⌗ | **Hash Function** | `HashFunction/` | Maps an infinite set of keys into a finite space | ◌ |
 
-<sub>✦ implementováno &nbsp;·&nbsp; ◌ připravuje se</sub>
+<sub>✦ implemented &nbsp;·&nbsp; ◌ in progress</sub>
 
 ---
 
-## ◈ Asymptotická složitost
+## ◈ Asymptotic Complexity
 
-| Struktura | Přístup | Vyhledání | Vložení | Odebrání |
+| Structure | Access | Search | Insert | Delete |
 |---|:---:|:---:|:---:|:---:|
-| Vektor | $\mathcal{O}(1)$ | $\mathcal{O}(n)$ | $\mathcal{O}(1)^{*}$ | $\mathcal{O}(n)$ |
-| Spojový seznam | $\mathcal{O}(n)$ | $\mathcal{O}(n)$ | $\mathcal{O}(1)$ | $\mathcal{O}(1)^{\dagger}$ |
-| Halda | $\mathcal{O}(1)^{\ddagger}$ | $\mathcal{O}(n)$ | $\mathcal{O}(\log n)$ | $\mathcal{O}(\log n)$ |
-| Binární vyhledávací strom | — | $\mathcal{O}(\log n)$ / $\mathcal{O}(n)$ | $\mathcal{O}(\log n)$ / $\mathcal{O}(n)$ | $\mathcal{O}(\log n)$ / $\mathcal{O}(n)$ |
-| Hashovací tabulka | — | $\mathcal{O}(1)$ / $\mathcal{O}(n)$ | $\mathcal{O}(1)$ / $\mathcal{O}(n)$ | $\mathcal{O}(1)$ / $\mathcal{O}(n)$ |
-| FSA | — | $\mathcal{O}(n)$ v délce vstupu | — | — |
+| Vector | $\mathcal{O}(1)$ | $\mathcal{O}(n)$ | $\mathcal{O}(1)^{*}$ | $\mathcal{O}(n)$ |
+| Linked List | $\mathcal{O}(n)$ | $\mathcal{O}(n)$ | $\mathcal{O}(1)$ | $\mathcal{O}(1)^{\dagger}$ |
+| Heap | $\mathcal{O}(1)^{\ddagger}$ | $\mathcal{O}(n)$ | $\mathcal{O}(\log n)$ | $\mathcal{O}(\log n)$ |
+| Binary Search Tree | — | $\mathcal{O}(\log n)$ / $\mathcal{O}(n)$ | $\mathcal{O}(\log n)$ / $\mathcal{O}(n)$ | $\mathcal{O}(\log n)$ / $\mathcal{O}(n)$ |
+| Hash Table | — | $\mathcal{O}(1)$ / $\mathcal{O}(n)$ | $\mathcal{O}(1)$ / $\mathcal{O}(n)$ | $\mathcal{O}(1)$ / $\mathcal{O}(n)$ |
+| FSA | — | $\mathcal{O}(n)$ in input length | — | — |
 
 <sub>
-* amortizovaně &nbsp;·&nbsp;
-† při známém ukazateli na uzel &nbsp;·&nbsp;
-‡ pouze minimum / maximum &nbsp;·&nbsp;
-zápis A / B =
+* amortized &nbsp;·&nbsp;
+† given a pointer to the node &nbsp;·&nbsp;
+‡ min / max only &nbsp;·&nbsp;
+A / B = average / worst case
+</sub>
+
+---
+
+## ◈ Topology
+
+```mermaid
+graph TD
+    P[("Memory")] --> S["Contiguous memory"]
+    P --> N["Non-contiguous memory"]
+    P --> A["Abstract model"]
+
+    S --> V["▦ Vector"]
+    S --> H["▲ Heap"]
+
+    N --> L["⛓ Linked List"]
+    N --> B["⑂ Binary Tree"]
+
+    A --> F["⟳ State Automaton"]
+    A --> X["⌗ Hash Function"]
+
+    V -. "underlying array" .-> H
+    X -. "key distribution" .-> V
+```
+
+---
+
+## ◈ Repository Layout
+
+```
+Algorithms-DataStructures/
+│
+├── FSA/            ⟳  finite state automaton
+├── Vektor/         ▦  dynamic array
+├── LinkedList/     ⛓  linked list
+├── Heap/           ▲  binary heap
+├── BinaryTree/     ⑂  binary tree
+├── HashFunction/   ⌗  hash function
+│
+└── README.md
+```
+
+---
+
+## ◈ Build & Run
+
+```bash
+# clone
+git clone https://github.com/d1g1talPr1nce/Algortimy-DatoveStruktury.git
+cd Algortimy-DatoveStruktury/Vektor
+
+# compile with strict warnings
+gcc -std=c11 -Wall -Wextra -pedantic -g *.c -o vector
+
+# run
+./vector
+```
+
+### ⌬ Memory Checks
+
+```bash
+# detect leaks and invalid memory access
+valgrind --leak-check=full --show-leak-kinds=all ./vector
+
+# alternative: compiler sanitizers
+gcc -std=c11 -g -fsanitize=address,undefined *.c -o vector
+```
+
+---
+
+## ◈ Principles
+
+```
+ ◆  No external libraries          – C standard library only
+ ◆  Every allocation has an owner  – and the owner is responsible for freeing it
+ ◆  No undefined behavior          – verified with sanitizers and Valgrind
+ ◆  Edge cases first               – empty structure, single element, overflow
+ ◆  Understanding before speed     – make it correct, then make it fast
+```
+
+---
+
+<div align="center">
+
+```
+· · ·  ⟁  · · ·
+```
+
+<sub>Crafted by <b>d1g1talPr1nce</b> &nbsp;·&nbsp; University &nbsp;·&nbsp; 2026</sub>
+
+<sub><i>A structure is a frozen algorithm. An algorithm is a structure in motion.</i></sub>
+
+</div>
