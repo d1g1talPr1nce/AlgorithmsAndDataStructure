@@ -9,7 +9,7 @@
  └───────────────────────────────────────────────┘
 ```
 
-*„Paměť je jen prázdnota, dokud do ní nevložíš strukturu."*
+*„I see beyond the veil"*
 
 <br>
 
@@ -42,10 +42,10 @@ a jak zanikají.
 |:---:|---|---|---|:---:|
 | ⟳ | **Konečný stavový automat** | [`FSA/`](./FSA) | Klasifikace vstupu průchodem přes konečnou množinu stavů | ✦ |
 | ▦ | **Vektor** (dynamické pole) | [`Vektor/`](./Vektor) | Souvislý blok paměti s geometrickým růstem kapacity | ✦ |
-| ⛓ | **Spojový seznam** | `LinkedList/` | Uzly propojené ukazateli, paměť roztroušená v haldě | ◌ |
-| ▲ | **Halda** (heap) | `Heap/` | Úplný binární strom uložený v poli, invariant haldy | ◌ |
-| ⑂ | **Binární strom** | `BinaryTree/` | Rekurzivní hierarchie uzlů, uspořádání klíčů | ◌ |
-| ⌗ | **Hashovací funkce** | `HashFunction/` | Zobrazení nekonečné množiny klíčů do konečného prostoru | ◌ |
+| ⛓ | **Spojový seznam** | `LinkedList/` | Uzly propojené ukazateli, paměť roztroušená v haldě | ✦ |
+| ▲ | **Halda** (heap) | `Heap/` | Úplný binární strom uložený v poli, invariant haldy | ✦ |
+| ⑂ | **Binární strom** | `BinaryTree/` | Rekurzivní hierarchie uzlů, uspořádání klíčů | ✦ |
+| ⌗ | **Hashovací funkce** | `HashFunction/` | Zobrazení nekonečné množiny klíčů do konečného prostoru | ✦ |
 
 <sub>✦ implementováno &nbsp;·&nbsp; ◌ připravuje se</sub>
 
