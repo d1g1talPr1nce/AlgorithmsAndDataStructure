@@ -40,8 +40,8 @@ how it moves, and how it disappears.
 |:---:|---|---|---|:---:|
 | ⟳ | **Finite State Automaton** | [`FSA/`](./FSA) | Classifies input by moving through a finite set of states | ✦ |
 | ▦ | **Vector** (dynamic array) | [`Vektor/`](./Vektor) | Contiguous block of memory with geometric capacity growth | ✦ |
-| ⛓ | **Linked List** | `LinkedList/` | Nodes connected by pointers, memory scattered across the heap | ◌ |
-| ▲ | **Heap** | `Heap/` | Complete binary tree stored in an array, governed by the heap invariant | ◌ |
+| ⛓ | **Linked List** | `LinkedList/` | Nodes connected by pointers, memory scattered across the heap | ✦ |
+| ▲ | **Heap** | `Heap/` | Complete binary tree stored in an array, governed by the heap invariant | ✦ |
 | ⑂ | **Binary Tree** | `BinaryTree/` | Recursive hierarchy of nodes with ordered keys | ◌ |
 | ⌗ | **Hash Function** | `HashFunction/` | Maps an infinite set of keys into a finite space | ◌ |
 
